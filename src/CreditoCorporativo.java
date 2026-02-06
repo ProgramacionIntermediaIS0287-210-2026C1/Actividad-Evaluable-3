@@ -1,20 +1,39 @@
 public class CreditoCorporativo {
-    private String id;
+    private String Id;
     private double montoPrestado;
     private double saldoPendiente;
     private double tasaInteres;
     private boolean esRiesgoso;
-    
 
-    public CreditoCorporativo(String id, double montoPrestado, double saldoPendiente,double tasaInteres, boolean esRiesgoso) {
-        this.id = id;
+    public CreditoCorporativo(String Id, double montoPrestado,double tasaInteres) {
+        this.Id = Id;
         this.montoPrestado = montoPrestado;
-        this.saldoPendiente = saldoPendiente;
+        this.saldoPendiente = montoPrestado;
         this.tasaInteres = tasaInteres;
-        this.esRiesgoso = esRiesgoso;
+        this.esRiesgoso = false;
+        }
+
+    public CreditoCorporativo(String Id, double montoPrestado,double tasaInteres, double saldoPendiente) {
+        this.Id = Id;
+        this.montoPrestado = montoPrestado;
+        this.saldoPendiente = montoPrestado;
+        this.tasaInteres = tasaInteres;
+        this.esRiesgoso = false;
+        }
+
+    public CreditoCorporativo(String Id, double montoPrestado) {
+        this.Id = Id;
+        this.montoPrestado = montoPrestado;
+        this.saldoPendiente = montoPrestado;
+        this.tasaInteres = 1.5;
+        this.esRiesgoso = false;
+        }
+    public void setsaldoPendiente (double saldoPendiente) {
+        this.saldoPendiente = saldoPendiente;
+    
     }
 
-    public String getid() {
+    public String getId() {
         return id;
     }
 
