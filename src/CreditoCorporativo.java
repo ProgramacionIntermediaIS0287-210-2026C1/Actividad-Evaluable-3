@@ -32,6 +32,14 @@ public class creditoCorporativo{
         esRiesgoso=false
     }
 
+    public void saldoPendiente(_saldoPendiente){
+        if (saldoPendiente <=0){
+           saldoPendiente=_saldoPendiente   
+        }else {
+            system.out.println("Operacion rechazada: El soldo no puede ser negativo.");
+        }   
+    }
+    
 
 
     public void setsaldoPendiente(double saldoPendiente){
