@@ -29,12 +29,15 @@ public class CreditoCorporativo {
         this.esRiesgoso = false;
         }
     public void setsaldoPendiente (double saldoPendiente) {
-        this.saldoPendiente = saldoPendiente;
-    
+        if (saldoPendiente < 0) {
+            System.out.println("Error: saldoPendiente no puede ser negativo");
+        } else {
+            this.saldoPendiente = saldoPendiente;
+        }
     }
 
     public String getId() {
-        return id;
+        return Id;
     }
 
     public double getmontoPrestado() {
