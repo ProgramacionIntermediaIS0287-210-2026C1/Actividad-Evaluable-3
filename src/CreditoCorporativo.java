@@ -21,6 +21,7 @@ public class creditoCorporativo{
         saldoPendiente=_saldoPendiente
         tasaInteres=_tasaInteres
         esRiesgoso=false
+        
     }
 
     /*Credito VIP*/
@@ -39,7 +40,7 @@ public class creditoCorporativo{
             system.out.println("Operacion rechazada: El soldo no puede ser negativo.");
         }   
     }
-    
+
 
 
     public void setsaldoPendiente(double saldoPendiente){
