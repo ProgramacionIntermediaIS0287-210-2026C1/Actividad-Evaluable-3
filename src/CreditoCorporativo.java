@@ -39,11 +39,38 @@ public class creditoCorporativo{
         }else {
             system.out.println("Operacion rechazada: El soldo no puede ser negativo.");
         }   
-    }
-
-
-
     public void setsaldoPendiente(double saldoPendiente){
         this.saldoPendiente=saldoPendiente;
     }
+
+    }
+
+
+    public String getId() { return id; }
+    
+    public double getMontoPrestado() { return montoPrestado; }
+
+    public double getSaldoPendiente() { return saldoPendiente; }
+
+    public double getTasaInteres() { return tasaInteres; }
+
+    
+    public boolean isEsRiesgoso() {
+        return this.saldoPendiente > (this.montoPrestado * 1.20);
+    }
+
+    
+    public void abandonarCapital(double cantidad){
+      if(cantidad < =0 ){
+        system.out.println("debe validar que la cantidad sea positiva.");
+        return
+      }
+        
+      }
+    
+    public void setabandonarCapital(double cantidad){
+        this.cantidad=cantidad;
+    }
+
+    public void 
 }
