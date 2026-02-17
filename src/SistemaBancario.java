@@ -11,6 +11,13 @@ public class SistemaBancario {
         System.out.println("Auditoria");
         System.out.println("¿Es riesgoso?: " + (miCredito.getEsRiesgoso() ? "Si" : "No"));
 
+        System.out.println("Prueba de Referencia");
+        System.out.printf("Saldo antes del alivio", miCredito.getSaldoPendiente());
 
+        GestorDeCobranza gestor = new GestorDeCobranza();
+        gestor.aplicarAlivioFinanciero(miCredito);
+
+        System.out.printf("Saldo después del alivio", miCredito.getSaldoPendiente());
+    }
 }
     
