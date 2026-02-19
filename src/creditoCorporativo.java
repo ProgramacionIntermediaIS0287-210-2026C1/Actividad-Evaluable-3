@@ -38,7 +38,7 @@ public class creditoCorporativo{
     public boolean isEsRiesgoso() {
         return this.saldoPendiente > (this.montoPrestado * 1.20);
     }
-    public void abandonarCapital(double cantidad) {
+    public void abonarCapital(double cantidad) {
         if(cantidad <=0){
             System.out.println("la cantidad debe ser positiva.");
             return;
